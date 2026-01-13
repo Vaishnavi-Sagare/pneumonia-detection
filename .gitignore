@@ -1,0 +1,21 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (large files)
+pneumonia_data/
+chest-xray-pneumonia.zip
+
+# Trained models
+*.h5
+
+# OS files
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+
